@@ -1,0 +1,5 @@
+-- queries.sql
+-- Run against data/processed/campaigns.db, table: customers (cleaned data)
+-- 1. Conversion rate of each campaign      (to write)
+-- 2. Conversion rate of each segment       (to write)
+-- 3. Profit of campaign 6                  (to write)
