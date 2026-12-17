@@ -1,6 +1,6 @@
 # Marketing Campaign Analysis (iFood)
 
-Analysis of six marketing campaigns for 2,240 customers: which campaigns converted best,
+Analysis of six marketing campaigns for 2,240 customer records (2,058 after removing duplicates): which campaigns converted best,
 which segments respond best, and who the next campaign should target.
 
 ## Repository contents
@@ -21,6 +21,7 @@ which segments respond best, and who the next campaign should target.
 4. Put `ml_project1_data.csv` in `data/raw/`. Check its separator, since some versions use tabs or semicolons.
 5. `jupyter notebook analysis.ipynb`, then Kernel > Restart & Run All.
    Or headless: `jupyter nbconvert --to notebook --execute analysis.ipynb`
+6. The last notebook cell builds the report PDF at `report/report.pdf` (uses reportlab).
 
 ## Definitions
 See the task brief: conversion, conversion rate, total spend, campaign profit.
